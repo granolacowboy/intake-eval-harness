@@ -9,7 +9,7 @@ description = "Deterministic answer and tool-trace evaluation for MCP servers"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Rich Berman" }]
+authors = [{ name = "Richard Berman" }]
 dependencies = [
   "anthropic>=0.39.0",
   "mcp>=1.8.0,<2",

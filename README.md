@@ -158,4 +158,4 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-<sub>Maintained by [Rich Berman](https://github.com/granolacowboy) / [MHSB Solutions](https://github.com/MHSBai). Contributions welcome.</sub>
+<sub>Maintained by [Richard Berman](https://github.com/granolacowboy) / [MHSB Solutions](https://github.com/MHSBai). Contributions welcome.</sub>
