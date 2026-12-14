@@ -5,6 +5,10 @@
 
 A small evaluation harness for tool-using MCP servers: run a fixed suite against a Model Context Protocol server, score the final answer, and enforce optional deterministic assertions over the tool trace. Extracted from [`intake-triage-mcp`](https://github.com/granolacowboy/intake-triage-mcp), and used to score that server's tools against golden expectations.
 
+**Result:** a run fails when the answer is right but the path is wrong, such as a skipped required tool or a forbidden call, and it stops before a model call that would pass its turn cap or input-token cap. 16 tests cover the scoring helpers and those budget limits.
+
+**Write-up:** [deterministic legal intake safety proof](https://granolacowboy.dev/projects/intake-safety/), which shows where this harness sits in the intake system.
+
 ## What it does
 
 - Connects to an MCP server over stdio, SSE, or streamable HTTP (see `connections.py`).
@@ -17,8 +21,6 @@ A small evaluation harness for tool-using MCP servers: run a fixed suite against
 - Writes Markdown, machine-readable JSON, and JUnit XML evidence.
 - Can compare a run to prior JSON evidence and fail on accuracy or trace-validity regression.
 - Tool inputs/results are omitted by default; redacted traces carry a SHA-256 of each tool result instead.
-
-> **Engineering note:** [How I use AI agents to build deterministic systems without trusting the agents to be deterministic](https://granolacowboy.dev/writing/post-4-deterministic-ai) explains why this harness treats execution behavior as part of correctness.
 
 ## Why it exists
 
